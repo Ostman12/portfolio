@@ -1,3 +1,3 @@
-**URGENT** EMERGENCY ANNOUNCEMENT **URGENT**
+EMERGENCY ANNOUNCEMENT
 ============================================
 Butter chicken Chalupa coming to TacoBell December 10th.
